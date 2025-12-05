@@ -1,0 +1,15 @@
+name = "advent-of-code-2025"
+version = "0.1.0"
+defaultTargets = ["advent-of-code-2025"]
+
+[[lean_lib]]
+name = "AdventOfCode2025"
+
+[[lean_exe]]
+name = "advent-of-code-2025"
+root = "Main"
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "main"
